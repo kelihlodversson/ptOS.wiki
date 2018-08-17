@@ -14,10 +14,16 @@
 ## Raspberry PI 0 w
 _untested_ 
 
-## Raspberry PI 1
+## Raspberry PI A
 _untested_ 
 
-## Raspberry PI 2
+## Raspberry PI B
+_untested_ 
+
+## Raspberry PI 2B
+_untested_ 
+
+## Raspberry PI 2B+
 _untested_ 
 
 ## Raspberry PI 3B
